@@ -3,7 +3,6 @@
 AgriPro is a **modern e-commerce web application** designed specifically for the **agricultural sector**.  
 It bridges the gap between **farmers**, **buyers**, and **vendors**, allowing them to trade agricultural products directly — ensuring **transparency, fair pricing, and accessibility**.
 
----
 
 ## 🚀 Features
 
@@ -15,14 +14,12 @@ It bridges the gap between **farmers**, **buyers**, and **vendors**, allowing th
 - ⭐ **Ratings & Reviews** — Foster trust and transparency between users  
 - 📱 **Responsive UI** — Fully optimized for mobile, tablet, and desktop  
 
----
 
 ## 🛠️ Tech Stack
 
 - Html
 - Javascript
 - Css
-
 
 ### **Utilities & Tools**
 - Cloudinary → Image storage & management  
