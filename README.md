@@ -30,8 +30,6 @@ It bridges the gap between **farmers**, **buyers**, and **vendors**, allowing th
 - GitHub Actions → Continuous Integration & Deployment (CI/CD)  
 - Postman → API testing  
 
----
-
 ## ⚙️ Installation and Setup
 
 ### **Prerequisites**
@@ -41,7 +39,6 @@ Make sure you have installed:
 - **MongoDB** (local or MongoDB Atlas account)
 - **Git** (for cloning the repository)
 
----
 
 ### **1. Clone the Repository**
 ```bash
